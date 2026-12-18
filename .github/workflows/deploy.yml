@@ -1,4 +1,5 @@
 name: Deploy SHOKY AI website to GitHub Pages
+# A fresh run publishes one clean Pages artifact per deployment.
 
 on:
   push:
